@@ -31,8 +31,7 @@ Aplicação desktop em Python (**CustomTkinter**) integrada ao **Arduino** via c
 │   ├── backward.png
 │   ├── left.png
 │   └── right.png
-└── arduino/                # Sketch (.ino) enviado para a placa Arduino
-    └── robotic_arm.ino
+└── robotic_arm.ino               # Sketch (.ino) enviado para a placa Arduino
 ```
 
 ## Hardware e ligações padrão
